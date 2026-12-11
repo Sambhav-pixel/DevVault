@@ -1,4 +1,6 @@
 # DevVault
+<img width="1010" height="732" alt="image" src="https://github.com/user-attachments/assets/0ad6b098-6ec8-496b-bbe5-376ece27891b" />
+<img width="1027" height="720" alt="image" src="https://github.com/user-attachments/assets/5beb6b7b-0efd-4aed-9c5d-69f8b47beaf5" />
 
 A personal developer productivity workspace built with **Python, Flask, SQLite, HTML, CSS and vanilla JavaScript**. Save reusable code, track coding goals, organise learning resources and log coding time — all in one responsive dark dashboard.
 
